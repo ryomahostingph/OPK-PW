@@ -1,0 +1,18 @@
+automacro CodeDetected {
+    	exclusive 1
+    	console /code=(\d+)/
+    	call {
+	do eval Utils::Win32::playSound('C:\alarm.wav')
+	pause 1
+	do eval Utils::Win32::playSound('C:\alarm.wav')
+	pause 1
+	do eval Utils::Win32::playSound('C:\alarm.wav')
+        $number = $.lastMatch1
+	pause 1
+        do talk num $number
+	pause 5
+	do reload macros
+    }
+}
+
+

@@ -1,0 +1,22 @@
+automacro pincode {
+	NpcMsg /code=/
+	exclusive 1
+	call {
+		$msg = $.NpcMsgLastMsg
+		$line = &eval((split 'code=', "$msg")[1])
+		$num = &eval((split '&player=', "$line")[0])
+		log $num
+		do talk num $num
+		pause 1
+		do talk cont
+	}
+}
+
+automacro antibot {
+	NpcMsg /Enhanced Anti-Bot System/
+	exclusive 1
+	call {
+		pause 1
+		do talk cont
+	}
+}

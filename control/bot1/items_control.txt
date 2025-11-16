@@ -1,0 +1,7 @@
+all 0 1 0
+
+Red Potion 0 0 0
+Novice Potion 0 0 0
+Free Ticket for Kafra Storage 0 0 0
+Wizard Guide Book 0 0 0
+Sage Guide Book 0 0 0
