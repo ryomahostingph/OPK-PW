@@ -1,4 +1,0 @@
-[2025.11.16 23:25:17][C] Welcome to Poring World
-[2025.11.16 23:25:17][C] Security is disabled!
-[2025.11.16 23:25:17][C] [ System ] : Use @security to set your security system!
-[2025.11.16 23:26:06][LB] Currently, the Dungeon Teleport Service Provider Election is being held in all major cities. Your participation is appreciated.
